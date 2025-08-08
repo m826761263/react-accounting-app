@@ -1,0 +1,96 @@
+.recent-transactions-container {
+  width: 100%;
+}
+
+.rt-no-transactions {
+  text-align: center;
+  color: #666;
+  padding: 20px 0;
+}
+
+.rt-transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rt-transactions-table th,
+.rt-transactions-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.rt-transactions-table th {
+  background-color: #f9f9f9;
+  font-weight: bold;
+  color: #333;
+}
+
+.rt-transactions-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.rt-category-cell {
+  display: flex;
+  align-items: center;
+}
+
+.rt-category-icon {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.rt-amount {
+  font-weight: bold;
+}
+
+.rt-income .rt-amount {
+  color: #2ecc71;
+}
+
+.rt-expense .rt-amount {
+  color: #e74c3c;
+}
+
+.rt-action-cell {
+  text-align: right;
+}
+
+.rt-view-link {
+  color: #3498db;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.rt-view-link:hover {
+  background-color: #e8f4fd;
+}
+
+.rt-view-all-link-container {
+  text-align: right;
+  margin-top: 15px;
+}
+
+.rt-view-all-link {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rt-view-all-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .rt-transactions-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .rt-transactions-table th,
+  .rt-transactions-table td {
+    padding: 8px 10px;
+  }
+}

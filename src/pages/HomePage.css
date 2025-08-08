@@ -1,0 +1,130 @@
+.home-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.home-header h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.home-header h2 {
+  font-size: 18px;
+  color: #666;
+  font-weight: normal;
+}
+
+.account-summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 0 10px 10px 0;
+  text-align: center;
+}
+
+.summary-card.balance {
+  background-color: #f0f9ff;
+  border-left: 5px solid #3498db;
+}
+
+.summary-card.income {
+  background-color: #e6f7ee;
+  border-left: 5px solid #2ecc71;
+}
+
+.summary-card.expense {
+  background-color: #fff0f0;
+  border-left: 5px solid #e74c3c;
+}
+
+.summary-card h3 {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.summary-card .amount {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.balance .amount {
+  color: #3498db;
+}
+
+.income .amount {
+  color: #2ecc71;
+}
+
+.expense .amount {
+  color: #e74c3c;
+}
+
+.charts-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.chart-card {
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 0 10px 10px 0;
+}
+
+.chart-card h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.recent-transactions,
+.budget-summary {
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.recent-transactions h3,
+.budget-summary h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .account-summary,
+  .charts-container {
+    flex-direction: column;
+  }
+
+  .summary-card,
+  .chart-card {
+    margin-right: 0;
+  }
+}

@@ -1,0 +1,93 @@
+.budget-summary {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.budget-summary-empty {
+  text-align: center;
+  padding: 40px 0;
+  color: #666;
+  font-style: italic;
+}
+
+.budget-item {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.budget-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.budget-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.budget-amount {
+  margin: 0;
+  font-weight: bold;
+  color: #333;
+}
+
+.budget-progress-container {
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.budget-progress {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.low-usage {
+  background-color: #2ecc71;
+}
+
+.medium-usage {
+  background-color: #f39c12;
+}
+
+.high-usage {
+  background-color: #e74c3c;
+}
+
+.budget-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+}
+
+.used {
+  margin: 0;
+}
+
+.remaining {
+  margin: 0;
+}
+
+.percentage {
+  margin: 0;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .budget-details {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

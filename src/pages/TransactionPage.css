@@ -1,0 +1,206 @@
+.transaction-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+}
+
+.tp-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.tp-page-header h1 {
+  font-size: 24px;
+  color: #333;
+}
+
+.tp-add-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tp-add-button:hover {
+  background-color: #2980b9;
+}
+
+.tp-loading-message,
+.tp-error-message,
+.tp-no-transactions {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.tp-error-message {
+  color: #e74c3c;
+}
+
+.tp-filters-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.tp-filter-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+}
+
+.tp-filter-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #666;
+  font-size: 14px;
+}
+
+.tp-filter-select,
+.tp-filter-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.tp-filter-select {
+  background-color: white;
+  cursor: pointer;
+}
+
+.tp-transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tp-transactions-table th,
+.tp-transactions-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.tp-transactions-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  color: #333;
+}
+
+.tp-transactions-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.tp-category-cell {
+  display: flex;
+  align-items: center;
+}
+
+.tp-category-icon {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.tp-amount {
+  font-weight: bold;
+}
+
+.tp-income .tp-amount {
+  color: #2ecc71;
+}
+
+.tp-expense .tp-amount {
+  color: #e74c3c;
+}
+
+.tp-actions-cell {
+  display: flex;
+  gap: 10px;
+}
+
+.tp-action-link {
+  padding: 6px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.tp-actions-cell .tp-view-link {
+  color: #3498db !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+  line-height: 1.4 !important; /* 明确设置行高 */
+  padding: 6px 10px !important;
+  margin: 0 !important;
+  border: none !important;
+  background: none !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+  font-family: inherit !important;
+  font-weight: normal !important;
+  text-align: center !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+}
+
+.tp-view-link:hover {
+  background-color: #e8f4fd;
+}
+
+.tp-delete-link {
+  color: #e74c3c;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.tp-delete-link:hover {
+  background-color: #fdecea;
+}
+
+@media (max-width: 768px) {
+  .tp-filters-container {
+    flex-direction: column;
+  }
+
+  .tp-transactions-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .tp-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .tp-add-button {
+    width: 100%;
+    text-align: center;
+  }
+}
