@@ -1,14 +1,5 @@
 // 定义缓存名称和版本
 const CACHE_NAME = 'accounting-app-cache-v1';
-const ASSETS_TO_CACHE = [
-  '/',
-  '/index.html',
-  '/static/js/main.chunk.js',
-  '/static/js/0.chunk.js',
-  '/static/js/bundle.js',
-  '/favicon.ico',
-  '/manifest.json'
-];
 
 // 安装Service Worker
 self.addEventListener('install', (event) => {
@@ -16,7 +7,8 @@ self.addEventListener('install', (event) => {
     caches.open(CACHE_NAME)
       .then((cache) => {
         console.log('Opened cache');
-        return cache.addAll(ASSETS_TO_CACHE);
+        // 使用self.__WB_MANIFEST获取要缓存的文件列表
+        return cache.addAll(self.__WB_MANIFEST || []);
       })
   );
   self.skipWaiting();
